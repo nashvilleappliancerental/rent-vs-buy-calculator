@@ -2,7 +2,7 @@
 
 A small, honest, dependency-free **rent-vs-buy calculator** for washers, dryers, or any rentable equipment. Drop it into any page, configure it for your business, and theme it with CSS variables. No frameworks, no build step, no tracking.
 
-**[Live demo →](https://nashvilleappliancerental.github.io/rent-vs-buy-calculator/)**
+**[Live demo →](https://nashvilleappliancerental.com/guides/rent-vs-buy-washer-dryer-calculator)**
 
 > Built and maintained by [Nashville Appliance Rental](https://nashvilleappliancerental.com), a flat-rate washer and dryer rental service in Nashville, TN. We built this to answer a question every renter asks, so we open-sourced it for anyone running a rental business.
 
