@@ -1,0 +1,26 @@
+{
+  "name": "rent-vs-buy-calculator",
+  "version": "1.0.0",
+  "description": "A small, honest, dependency-free rent-vs-buy calculator widget for washers, dryers, and rentable equipment.",
+  "type": "module",
+  "main": "src/rent-vs-buy-calculator.js",
+  "exports": {
+    ".": "./src/rent-vs-buy-calculator.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "rent-vs-buy",
+    "calculator",
+    "widget",
+    "appliance-rental",
+    "washer-dryer",
+    "vanilla-js",
+    "no-dependencies",
+    "embeddable"
+  ],
+  "homepage": "https://nashvilleappliancerental.com",
+  "license": "MIT"
+}
